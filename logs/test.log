@@ -1,0 +1,28 @@
+[2025-09-30 12:15:22] [INFO] HandleWindowAndTabsTest - Driver quit
+[2025-09-30 12:18:01] [INFO] HandleWindowAndTabsTest - Driver quit
+[2025-09-30 12:20:40] [INFO] HandleWindowAndTabsTest - Driver quit
+[2025-09-30 12:24:19] [INFO] HandleWindowAndTabsTest - Driver quit
+[2025-09-30 12:27:29] [INFO] HandleWindowAndTabsTest - Driver quit
+[2025-09-30 12:28:44] [INFO] HandleWindowAndTabsTest - Driver quit
+[2025-09-30 12:32:36] [INFO] HandleWindowAndTabsTest - Driver quit
+[2025-09-30 12:33:34] [INFO] HandleWindowAndTabsTest - Driver quit
+[2025-09-30 12:34:34] [INFO] HandleWindowAndTabsTest - Driver quit
+[2025-09-30 12:35:06] [INFO] HandleWindowAndTabsTest - Driver quit
+[2025-09-30 12:40:13] [INFO] HandleWindowAndTabsTest - Driver quit
+[2025-09-30 12:41:27] [INFO] HandleWindowAndTabsTest - verifying new tab text --> expected: {}, actual: {}
+[2025-09-30 12:41:28] [INFO] HandleWindowAndTabsTest - Driver quit
+[2025-09-30 12:44:04] [INFO] HandleWindowAndTabsTest - new tab text should be displayed
+[2025-09-30 12:44:04] [INFO] HandleWindowAndTabsTest - Driver quit
+[2025-09-30 12:44:38] [INFO] HandleWindowAndTabsTest - new window text should be displayed
+[2025-09-30 12:44:38] [INFO] HandleWindowAndTabsTest - Driver quit
+[2025-09-30 12:50:03] [INFO] HandleWindowAndTabsTest - Enter credential and verification code text should be displayed --> expected: This is a sample page, actual: This is a sample page
+[2025-09-30 12:50:03] [INFO] HandleWindowAndTabsTest - Driver quit
+[2025-09-30 12:50:36] [INFO] HandleWindowAndTabsTest - Enter credential and verification code text should be displayed --> expected: This is a sample page, actual: This is a sample page
+[2025-09-30 12:50:36] [INFO] HandleWindowAndTabsTest - Driver quit
+[2025-09-30 12:51:44] [INFO] HandleWindowAndTabsTest - new tab text should be displayed --> expected: This is a sample page, actual: This is a sample page
+[2025-09-30 12:51:44] [INFO] HandleWindowAndTabsTest - Driver quit
+[2025-09-30 12:51:51] [INFO] HandleWindowAndTabsTest - new window text should be displayed --> expected: This is a sample page, actual: This is a sample page
+[2025-09-30 12:51:51] [INFO] HandleWindowAndTabsTest - Driver quit
+[2025-09-30 16:31:53] [INFO] HandleWindowAndTabsTest - Driver quit
+[2025-09-30 16:33:35] [INFO] HandleWindowAndTabsTest - new window text should be displayed --> expected: This is a sample page, actual: This is a sample page
+[2025-09-30 16:33:37] [INFO] HandleWindowAndTabsTest - Driver quit
