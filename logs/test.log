@@ -1,0 +1,6 @@
+[2025-09-18 18:11:34] [INFO] HomeTest - checking Amazon Page Title --> expected: true, actual: Amazon
+[2025-09-18 18:14:09] [INFO] HomeTest - checking Amazon Page Title --> expected: true, actual: Amazon
+[2025-09-18 18:14:16] [INFO] HomeTest - Searching product in search bar field
+[2025-09-18 18:14:16] [INFO] HomeTest - verifying search product --> expected: iPhone 15, actual: iPhone 15
+[2025-09-18 18:14:22] [INFO] HomeTest - Today Deals text should displayed
+[2025-09-18 18:14:28] [INFO] HomeTest - checking customer service page title --> expected: true, actual: Help
